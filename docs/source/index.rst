@@ -30,7 +30,7 @@ Benfordslaw
 
 **Assumptions of the data**
 
-	* The numbers need to be random and not assigned, with no imposed minimums or maximums.
+	* The numbers need to be random and not assigned, with no imposed minimums or maximums. Filtering the data by size before testing counts as imposing one; see the example "Pitfall: splitting data at a size cut-off".
 	* The numbers should cover several orders of magnitude
 	* Dataset should preferably cover at least 1000 samples. Though Benford's law has been shown to hold true for datasets containing as few as 50 numbers.
 
